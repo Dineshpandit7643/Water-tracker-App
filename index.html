@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Water Intake Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>💧 Water Tracker</h1>
+
+        <h2 id="count">0 / 8 Glasses</h2>
+        <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+</div>
+
+<p id="percentage">0%</p>
+        <button onclick="addWater()">+ Add Glass</button>
+
+<button onclick="removeWater()">- Remove Glass</button>
+
+<button onclick="resetTracker()">Reset</button>
+
+<p id="remaining">Remaining: 8 Glasses</p>
+    </div>
+    <h3 id="message"></h3>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
